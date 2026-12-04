@@ -1,9 +1,9 @@
 name: nvidia-legacy-580xx build
 
 on:
-  schedule:
-    - cron: '15 0 * * 1'
-      timezone: 'America/Sao_Paulo' 
+  #schedule:
+  #  - cron: '15 0 * * 1'
+  #    timezone: 'America/Sao_Paulo' 
   workflow_dispatch:
     inputs:
       fedora_version:
