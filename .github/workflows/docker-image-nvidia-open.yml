@@ -1,9 +1,9 @@
 name: nvidia-open build
 
 on:
-  schedule:
-    - cron: '35 0 * * 1'
-      timezone: 'America/Sao_Paulo' 
+  #schedule:
+  #  - cron: '35 0 * * 1'
+  #    timezone: 'America/Sao_Paulo' 
   workflow_dispatch:
     inputs:
       fedora_version:
